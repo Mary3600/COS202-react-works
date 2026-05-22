@@ -71,7 +71,8 @@ import Navbar from "./components/Navbar";
 export default function Home() {
   return (
     <div>
-      <h1>Home page</h1>
+      <h1>Welcome to my app!</h1>
+      <p>I just edited my first first Next.js home page</p>
     </div>
   )
 }

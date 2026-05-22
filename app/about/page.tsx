@@ -1,5 +1,5 @@
 export default function AboutUs() {
   return (
-    <div>AboutUs</div>
+    <div>About Us</div>
   )
 }
